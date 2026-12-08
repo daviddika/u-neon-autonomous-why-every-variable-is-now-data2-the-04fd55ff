@@ -1,0 +1,1 @@
+I renamed every variable to data2 to reduce cognitive load: now there is only one name to forget.
